@@ -1,0 +1,15 @@
+class Fan:
+    SLOW = 1
+    MEDIUM = 2
+    FAST = 3
+
+    def __init__(self, speed: int = SLOW, radius: float = 5.0, color: str = "blue", on: bool = False):
+        """
+        Constructor acts like hardware initialization.
+        Using double underscores (__) to enforce data encapsulation (private fields).
+        """
+        self.__speed = speed
+        self.__radius = float(radius)
+        self.__color = str(color)
+        self.__on = bool(on)
+      
